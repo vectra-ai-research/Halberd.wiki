@@ -6,4 +6,17 @@ Developed & maintained by [Vectra AI](https://www.vectra.ai), Halberd's intuitiv
 
 Harnessing a collection of meticulously crafted executable attack techniques, Halberd enables users to evaluate their defenses across various attack vectors, including Entra ID, M365, Azure and AWS.
 
-Halberd wiki provides detailed information about the tool, its setup and usage.
+Halberd [wiki](https://github.com/vectra-ai-research/Halberd/wiki) provides detailed information about the tool, its setup and usage.
+
+# Mission
+
+Halberd is built on the principle of delivering [Simple](https://github.com/vectra-ai-research/Halberd/wiki/Home/simple), [Fast](https://github.com/vectra-ai-research/Halberd/wiki/Home/fast) & [Effective](https://github.com/vectra-ai-research/Halberd/wiki/Home/effective) security testing. The goal is to lower the barrier to perform meaningful security testing in an effort to encourage everyone to perform more frequent and regular testing.
+
+## Simple
+Usability designed simple for everyone to understand and execute offensive techniques for testing. 
+
+## Fast 
+Developed for easy deployment and minimal setup requirements so users can quickly get started and complete testing. 
+
+## Effective
+Delivering testing capabilities focused on frequently targeting services and ubiquitous attack techniques to effectively test security of any environment. 
