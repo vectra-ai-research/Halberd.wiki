@@ -1,4 +1,4 @@
-# Welcome to the Halberd Wiki!
+# Halberd
 
 Halberd is an open-source security testing tool that enables cyber security professionals to proactively assess their security measures by executing a comprehensive array of attack techniques across multiple surfaces.
 
