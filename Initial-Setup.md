@@ -2,20 +2,21 @@
 
 Follow the steps below to setup Halberd in your linux or macOS environment. 
 
-## Download or clone from GitHub
+## 1. Download or Clone from GitHub
 `$ git clone https://github.com/vectra-ai-research/Halberd.git`
 
-## Move to Halberd directory
+## 2. Move to Halberd Directory
 `$ cd Halberd`
 
-## Create & activate python environment (optional but recommended)
+## 3. Create & Activate Python Environment (Optional but recommended)
 `$ python3 -m venv venv`
+
 `$ source venv/bin/activate`
 
-## Install dependencies
+## 4. Install dependencies
 `$ pip install -r requirements.txt`
 
-## Launch Halberd
+## 5. Launch Halberd
 `$ python3 Halberd.py`
 
 
