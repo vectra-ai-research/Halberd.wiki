@@ -22,7 +22,7 @@ Halberd [wiki](https://github.com/vectra-ai-research/Halberd/wiki) provides deta
 Halberd is built on the principle of delivering [Simple](https://github.com/vectra-ai-research/Halberd/wiki/Home/#simple), [Fast](https://github.com/vectra-ai-research/Halberd/wiki/Home/#fast) & [Effective](https://github.com/vectra-ai-research/Halberd/wiki#effective) security testing. The goal is to lower the barrier to perform meaningful security testing in an effort to encourage everyone to perform more frequent and regular testing.
 
 ## Simple
-Usability designed simple for everyone to understand and execute offensive techniques for testing. 
+Designed and packaged for easy operation of complex tasks. Simple tool for everyone to understand and execute offensive techniques for testing. 
 
 ## Fast 
 Developed for easy deployment and minimal setup requirements so users can quickly get started and complete testing. 
