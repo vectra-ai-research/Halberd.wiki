@@ -1,6 +1,8 @@
-Everyone is welcome to use and contribute to the tool, and help make security testing simple, fast and effective. 
+Got ideas for improvement? 
 
-As we all think of improvements and new capabilities to add, use the goal of [simple](https://github.com/vectra-ai-research/Halberd/wiki#simple), [fast](https://github.com/vectra-ai-research/Halberd/wiki#fast) & [effective](https://github.com/vectra-ai-research/Halberd/wiki#effective) security testing as the guiding principle. 
+Everyone is welcome to use, review and contribute to the tool development. Let's join forces to make security testing simple, fast and effective. Hard problems need easier solutions!
+
+As we all think of improvements and new capabilities to add to Halberd, use the goal of [simple](https://github.com/vectra-ai-research/Halberd/wiki#simple), [fast](https://github.com/vectra-ai-research/Halberd/wiki#fast) & [effective](https://github.com/vectra-ai-research/Halberd/wiki#effective) security testing as the guiding principle. 
 
 ## Areas of Focus
 
