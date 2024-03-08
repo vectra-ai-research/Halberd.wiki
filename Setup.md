@@ -1,6 +1,5 @@
-# Tool Setup
 
-Follow the steps below to setup Halberd in your linux or macOS environment. 
+Follow the steps below to setup Halberd on Linux or macOS. 
 
 ## 1. Download or Clone from GitHub
 `$ git clone https://github.com/vectra-ai-research/Halberd.git`
