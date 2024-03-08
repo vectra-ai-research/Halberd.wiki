@@ -7,7 +7,7 @@ Follow the steps below to setup Halberd on Linux or macOS.
 ## 2. Move to Halberd Directory
 `$ cd Halberd`
 
-## 3. Create & Activate Python Environment (Optional but recommended)
+## 3. Create & Activate Python Environment
 `$ python3 -m venv venv`
 
 `$ source venv/bin/activate`
