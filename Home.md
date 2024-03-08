@@ -1,4 +1,4 @@
-![Halberd logo](https://raw.githubusercontent.com/openrec0n/SAEF/dev/assets/favicon.ico?token=GHSAT0AAAAAAB6RLD43PDLDLPDDPXNVWGBCZPKF6JA)
+![Halberd logo](https://github.com/vectra-ai-research/Halberd/blob/main/assets/favicon.ico)
 
 Halberd is an open-source security testing tool that enables cyber security professionals to proactively assess their security measures by executing a comprehensive array of attack techniques across multiple surfaces.
 
