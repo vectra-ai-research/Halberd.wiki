@@ -15,6 +15,7 @@ Halberd [wiki](https://github.com/vectra-ai-research/Halberd/wiki) provides deta
 * [Usage](https://github.com/vectra-ai-research/Halberd/wiki/Usage) - Helpful instruction on accessing and using Halberd along with other Halberd capabilities. 
 * [Module Details](https://github.com/vectra-ai-research/Halberd/wiki/Module-Details) - Details on Halberd attack modules  
 * [Contributions](https://github.com/vectra-ai-research/Halberd/wiki/Contributions) - Information on adding contributions to the project. 
+* [FAQ](https://github.com/vectra-ai-research/Halberd/wiki/FAQ) - Quick answers to the most common and some obvious questions
 
 # Mission
 
