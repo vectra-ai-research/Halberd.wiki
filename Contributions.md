@@ -1,4 +1,4 @@
-Got ideas for improvement? 
+Hi, looks like you got some cool ideas 😎
 
 Everyone is welcome to use, review and contribute to the tool development. Let's join forces to make security testing simple, fast and effective. Hard problems need easier solutions!
 
@@ -21,3 +21,9 @@ Contribute by using, testing and reporting issues of the tool. Improve the sourc
 ### 3. New Tool Capabilities
 
 Add new capabilities such as modules to gather pre-requisite information for executing an attack, useful visualizations, reporting capabilities, etc. that make understanding, performing & responding to security testing easier and faster.
+
+## Report Bugs
+
+Found issues in the tool? Great, area of improvement! 
+
+To report bugs or other issues in the tool, [submit them here](https://github.com/vectra-ai-research/Halberd/issues/new). Try to add sufficient details of the issue and add screenshots wherever possible. 
