@@ -64,5 +64,8 @@ Total Unique Modules : 34
 * List Bucket Objects
 * Enumerate EC2 Instances
 
+## Privilege Escalation
+* Assume Role
+
 ## Collection
 * Download Bucket
