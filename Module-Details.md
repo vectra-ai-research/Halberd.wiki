@@ -2,7 +2,7 @@
 ```
 Attack Surface : Entra ID, M365, AWS
 
-Total Unique Modules : 36
+Total Unique Modules : 38
 ```
 > Note: Only unique modules are listed in each category. Modules overlap across multiple categories. 
 
@@ -70,3 +70,7 @@ Total Unique Modules : 36
 
 ## Collection
 * Exfil S3 Bucket
+
+## Impact
+* Delete S3 Bucket
+* Delete Bucket Objects
