@@ -2,7 +2,7 @@
 ```
 Attack Surface : Entra ID, M365, AWS
 
-Total Unique Modules : 35
+Total Unique Modules : 36
 ```
 > Note: Only unique modules are listed in each category. Modules overlap across multiple categories. 
 
@@ -62,6 +62,7 @@ Total Unique Modules : 35
 * List Buckets
 * List Bucket ACL
 * List Bucket Objects
+* List IAM Roles
 * Enumerate EC2 Instances
 
 ## Privilege Escalation
