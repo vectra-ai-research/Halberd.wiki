@@ -74,3 +74,4 @@ Total Unique Modules : 38
 ## Impact
 * Delete S3 Bucket
 * Delete Bucket Objects
+* Delete DynamoDB Table
