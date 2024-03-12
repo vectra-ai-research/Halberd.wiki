@@ -2,7 +2,7 @@
 ```
 Attack Surface : Entra ID, M365, AWS
 
-Total Unique Modules : 44
+Total Unique Modules : 45
 ```
 > Note: Only unique modules are listed in each category. Modules overlap across multiple categories. 
 
@@ -20,13 +20,14 @@ Total Unique Modules : 44
 * Modify Trusted IP Configuration
 
 ## Discovery
-* Discover Tenant Info
-* Discover User Accounts
-* Discover Groups
-* Discover Applications
-* Discover Conditional Access Policies
-* Discover User One Drive
-* Discover SharePoint Sites
+* Recon Tenant Info
+* Recon User Accounts
+* Recon Groups
+* Recon Applications
+* Recon Directory Roles
+* Recon Conditional Access Policies
+* Recon User One Drive
+* Recon SharePoint Sites
 
 ## Privilege Escalation
 * Add User to Group
