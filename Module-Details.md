@@ -2,7 +2,7 @@
 ```
 Attack Surface : Entra ID, M365, AWS
 
-Total Unique Modules : 42
+Total Unique Modules : 44
 ```
 > Note: Only unique modules are listed in each category. Modules overlap across multiple categories. 
 
@@ -31,10 +31,12 @@ Total Unique Modules : 42
 ## Privilege Escalation
 * Add User to Group
 * Assign Directory Role to User
+* Generate Application Credentials
 
 ## Persistence
 * Create Backdoor Account in Tenant
 * Invite External User to Tenant
+* Create New Application
 
 ## Impact
 * Remove User Account
