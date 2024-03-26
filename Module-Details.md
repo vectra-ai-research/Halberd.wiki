@@ -2,7 +2,7 @@
 ```
 Attack Surface : Entra ID, M365, AWS
 
-Total Unique Modules : 45
+Total Unique Modules : 47
 ```
 > Note: Only unique modules are listed in each category. Modules overlap across multiple categories. 
 
@@ -70,6 +70,8 @@ Total Unique Modules : 45
 * Enumerate EC2 Instances
 * Recon IAM Users
 * Recon IAM Policies
+* Recon Account Authorization Details
+* Recon User Details
 
 ## Privilege Escalation
 * Assume Role
