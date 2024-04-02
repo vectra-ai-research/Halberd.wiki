@@ -7,6 +7,7 @@ Start testing by accessing the Halberd web app in your browser:
 http://127.0.0.1:8050/
 ```
 
+# Halberd Components
 Halberd has 4 main views to perform security testing - 
 
 ## Access
