@@ -4,6 +4,8 @@ Everyone is welcome to use, review and contribute to the tool development. Let's
 
 As we all think of improvements and new capabilities to add to Halberd, use the goal of [simple](https://github.com/vectra-ai-research/Halberd/wiki#simple), [fast](https://github.com/vectra-ai-research/Halberd/wiki#fast) & [effective](https://github.com/vectra-ai-research/Halberd/wiki#effective) security testing as the guiding principle. 
 
+Note: We are working on adding more information and resources to this space to make contributions easier. 
+
 # Areas of Focus
 
 ### 1. New Attack Modules
@@ -27,3 +29,4 @@ Add new capabilities such as modules to gather pre-requisite information for exe
 Found issues in the tool? Great, area of improvement! 
 
 To report bugs or other issues in the tool, [submit them here](https://github.com/vectra-ai-research/Halberd/issues/new). Try to add sufficient details of the issue and add screenshots wherever possible. 
+
