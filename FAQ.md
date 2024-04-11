@@ -7,6 +7,6 @@ Q: Why is Halberd created?
 Q: What the heck is Halberd?
 > Glad you asked 🙌🏼 [Halberd](https://en.wikipedia.org/wiki/Halberd) is a cool sounding, cool looking and an incredibly powerful weapon from the medieval times that had great attacking and defensive capabilities. Here's what ChatGPT had to say: "A halberd is a type of pole weapon that was used in medieval Europe. It consists of a long shaft, often made of wood, with a sharp blade on one end and a pointed spike or hook on the other. The blade typically combines features of an axe blade and a spear point. Halberds were primarily used by infantry for thrusting, slashing, and hooking in close combat, particularly effective against cavalry."
 
-Q: Halberd logo is quite cool. How was it created? 
+Q: Halberd logo is quite cool. Who created it? 
 > Agreed 💯 It was digitally generated using [Craiyon](https://www.craiyon.com/)
 
