@@ -7,7 +7,7 @@ According to Microsoft it is "deprecated" and "will be removed from Microsoft En
 
 What's the fuss? It's hidden on the Microsoft Entra ID portal, making the role harder to assign and even harder to audit for administrators. How can you look for something you don't know exists? 
 
-The SpectreOps blog referenced below is the original work identifying this issue and provides great details on it. So if you are interested in learning more about the issue it is highly recommended you check out the blog.
+The SpectreOps blog [referenced](https://github.com/vectra-ai-research/Halberd/wiki/UC-%E2%80%90-Abusing-Hidden-Dangerous-Roles-in-Entra-ID/_edit#references) below is the original work identifying this issue and provides great details on it. So if you are interested in learning more about the issue it is highly recommended you check out the blog.
 
 Partner Tier2 Support is also a highly privileged role and grants a lot of powerful permissions in the environment including ability to escalate itself or anyone to Global Admin. 
 
@@ -41,6 +41,16 @@ Using _Halberd's Entra ID role assignment technique_ users can attempt privilege
 6. Enter "Partner Tier2 Support" for role
 7. Press `EXECUTE TECHNIQUE`
 8. Checkout technique result in `Response` section
+
+#### Initial Role Recon
+
+![Initial Role Recon](https://github.com/openrec0n/Halberd-Media-Assets/blob/main/Media/uc_abusing_hidden_roles/uc_role_initial_recon.png)
+
+#### Role Assignment Attempt
+![Assigning Hidden Role](https://github.com/openrec0n/Halberd-Media-Assets/blob/main/Media/uc_abusing_hidden_roles/uc_role_assignment.png)
+
+#### Role Assignment Confirmation
+![Confirming Role Assignment](https://github.com/openrec0n/Halberd-Media-Assets/blob/main/Media/uc_abusing_hidden_roles/uc_role_assign_confirmation.png)
 
 ## References
 * Original Blog - [The Most Dangerous Entra Role You’ve (Probably) Never Heard Of](https://posts.specterops.io/the-most-dangerous-entra-role-youve-probably-never-heard-of-e00ea08b8661) by [SpecterOps](https://specterops.io)
