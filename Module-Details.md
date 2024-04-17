@@ -2,7 +2,7 @@
 ```
 Attack Surface : Entra ID, M365, AWS
 
-Total Unique Modules : 47
+Total Unique Modules : 57
 ```
 > Note: Only unique modules are listed in each category. Modules overlap across multiple categories. 
 
@@ -83,3 +83,24 @@ Total Unique Modules : 47
 * Delete S3 Bucket
 * Delete Bucket Objects
 * Delete DynamoDB Table
+
+# Azure
+## Initial Access
+* Credential Access - Azure CLI
+* Service Principal Access - Azure CLI
+* Password Spray
+
+## Discovery
+* Recon Assigned Role
+* Recon VMs
+* Recon Resources
+
+## Privilege Escalation
+* Elevate Azure Access for Global Admin
+* Assign Azure Role
+
+## Defense Evasion
+* Create Resource Group
+
+## Impact
+* Delete Azure VM
