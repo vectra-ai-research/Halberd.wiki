@@ -1,6 +1,6 @@
 [Halberd](https://github.com/vectra-ai-research/Halberd) modules allow users to execute different attack techniques. Here is a list of all modules available in current release. 
 ```
-Attack Surface : Entra ID, M365, AWS
+Attack Surface : Entra ID, M365, AWS, Azure
 
 Total Unique Modules : 57
 ```
