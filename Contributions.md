@@ -30,3 +30,6 @@ Found issues in the tool? Great, area of improvement!
 
 To report bugs or other issues in the tool, [submit them here](https://github.com/vectra-ai-research/Halberd/issues/new). Try to add sufficient details of the issue and add screenshots wherever possible. 
 
+# Submit PR
+
+To contribute submit your [Pull Requests](https://github.com/vectra-ai-research/Halberd/pulls) to the [dev](https://github.com/vectra-ai-research/Halberd/tree/dev) branch of the project. 
