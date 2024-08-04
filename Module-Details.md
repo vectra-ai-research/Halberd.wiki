@@ -2,7 +2,7 @@
 ```
 Attack Surface : Entra ID, M365, AWS, Azure
 
-Total Unique Modules : 57
+Total Unique Modules : 64
 ```
 > Note: Only unique modules are listed in each category. Modules overlap across multiple categories. 
 
@@ -98,9 +98,20 @@ Total Unique Modules : 57
 ## Privilege Escalation
 * Elevate Azure Access for Global Admin
 * Assign Azure Role
+* Modify Access Key Vault
 
 ## Defense Evasion
 * Create Resource Group
+* Expose Storage Account
+
+## Credential Access
+* Dump Key Vault
+* Dump Automation Account
+* Dump Storage Account
+* Share VM Disk
+
+## Exfiltration
+* Share Storage Account Container
 
 ## Impact
 * Delete Azure VM
