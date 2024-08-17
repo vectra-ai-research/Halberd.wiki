@@ -44,3 +44,11 @@ Users can **view** and **download** the trace report directly from the Trace vie
 From the top navigation bar, navigate to `Trace`. 
 
 Click on `Download Trace` to download a local copy of the activity trace. 
+
+## Automator
+
+Automator allows managing & executing attack testing playbooks. Automator visualizes playbooks and provides options to execute or schedule the playbook.
+
+- Playbooks are a sequence of attack techniques that emulate an attacker behavior, a known incident or a testing plan.  
+
+Users can **view**, **edit**, **create**, **delete**, **import** and **export** Halberd playbooks.
