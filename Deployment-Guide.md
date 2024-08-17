@@ -62,7 +62,7 @@ Halberd can be installed in few minutes. Halberd is supported on [Linux](https:/
 ### 6. Start Halberd
 `$ python3 Halberd.py`
 
-## Linux
+## Linux Deployment
 
 ### 1. Download or Clone from GitHub
 `$ git clone https://github.com/vectra-ai-research/Halberd.git`
