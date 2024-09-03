@@ -15,6 +15,7 @@
   * [Access Halberd](https://github.com/vectra-ai-research/Halberd/wiki/Usage#access-halberd)
   * [Halberd Components](https://github.com/vectra-ai-research/Halberd/wiki/Usage#halberd-components)
   * [Testing Use Cases - Examples](https://github.com/vectra-ai-research/Halberd/wiki/Testing-Use-Cases)
+* [Halberd CLI](https://github.com/vectra-ai-research/Halberd/wiki/Halberd-CLI)
 * [Contributions](https://github.com/vectra-ai-research/Halberd/wiki/Contributions)
   * [Areas of Focus](https://github.com/vectra-ai-research/Halberd/wiki/Contributions#areas-of-focus)
   * [Reporting](https://github.com/vectra-ai-research/Halberd/wiki/Contributions#report-bugs)
