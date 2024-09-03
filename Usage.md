@@ -8,7 +8,7 @@ http://127.0.0.1:8050/
 ```
 
 # Halberd Components
-Halberd has 4 main views to perform security testing - 
+Halberd has 4 main views - 
 
 ## Access
 This is the Halberd Access manager that allows users to view and manage access to various targets for testing. Users can view active tokens / sessions, their validity and associated privileges and also switch between them to execute different kinds of actions. 
