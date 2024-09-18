@@ -18,6 +18,6 @@
 * [Halberd CLI](https://github.com/vectra-ai-research/Halberd/wiki/Halberd-CLI)
 * [Contributions](https://github.com/vectra-ai-research/Halberd/wiki/Contributions)
   * [Areas of Focus](https://github.com/vectra-ai-research/Halberd/wiki/Contributions#areas-of-focus)
-  * [Reporting](https://github.com/vectra-ai-research/Halberd/wiki/Contributions#report-bugs)
+  * [Bug Reporting](https://github.com/vectra-ai-research/Halberd/wiki/Contributions#report-bugs)
 * [FAQ](https://github.com/vectra-ai-research/Halberd/wiki/FAQ)
 * [Additional Resources](https://github.com/vectra-ai-research/Halberd/wiki/Additional-(Amazing)-Resources)
