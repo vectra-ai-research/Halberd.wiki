@@ -91,9 +91,16 @@ Total Unique Modules : 64
 * Password Spray
 
 ## Discovery
-* Recon Assigned Role
-* Recon VMs
-* Recon Resources
+* Enumerate VM
+* Enumerate Resources
+* Enumerate Resource Groups
+* Enumerate Role Assignment
+* Enumerate Virtual Machine Scale Set
+* Enumerate VM in VMSS
+
+## Execution
+* VM - Deploy Malicious Extension
+* VM - Execute Scripts/Commands
 
 ## Privilege Escalation
 * Elevate Azure Access for Global Admin
@@ -101,8 +108,9 @@ Total Unique Modules : 64
 * Modify Access Key Vault
 
 ## Defense Evasion
-* Create Resource Group
-* Expose Storage Account
+* Create New Resource Group
+* Expose Storage Account Public
+* Abuse Azure Policy - Disable Logging
 
 ## Credential Access
 * Dump Key Vault
