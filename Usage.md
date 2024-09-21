@@ -39,7 +39,7 @@ Note: New `RECON` dashboards are constantly added and existing ones are updated 
 
 Trace view offers reporting and tracking of Halberd's activity. Halberd logs attack techniques executed along with the technique information. 
 
-Users can **view** and **download** the trace report directly from the Trace view. The report is in a CSV format.
+Users can **view** and **download** the trace report directly from the Trace view. The report is in HTML format.
 
 From the top navigation bar, navigate to `Trace`. 
 
