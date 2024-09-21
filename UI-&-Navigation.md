@@ -1,14 +1,5 @@
 Halberd web app is intuitive and easy to navigate around (for most part 🙄). This document highlights different views / pages in the app. 
 
-# Access Halberd
-
-[Halberd](https://github.com/vectra-ai-research/Halberd) is used via an intuitive web application hosted locally. 
-
-Start testing by accessing the Halberd web app in your browser: 
-```
-http://127.0.0.1:8050/
-```
-
 # Halberd Home (/)
 The home page is a landing page when you first access Halberd. It provides information about the app, matrix of available techniques and other information regarding the testing coverage. `Home` can be accessed by clicking on the Halberd logo from anywhere in the app.
 
