@@ -1,10 +1,8 @@
-Halberd can be used and interacted in two ways. There's no wrong choice here, it totally depends on your use case. 
+Halberd enabled easy and fast security testing via a simple & intuitive interface. Against my belief that its the easiest thing to understand and that it doesn't require any documentation, here's one detailing everything about using Halberd - 
 
-The web app is the primary intended way to use Halberd, but you may choose to use the CLI for custom automations or simply for your love of amazing dark terminals. 
+1. [Access Halberd](#)
+2. [UI & Navigation](#)
+3. [Running Attacks](#)
+4. [Managing Access](#)
 
-1. [Halberd Web App (Preferred)](#)
-
-2. [Halberd CLI](#)
-
-(who doesn't love options 😎)
-
+> The web app is the primary intended way to use Halberd, but should you choose to build custom automations or scripts using Halberd modules, there is also the option for [Halberd CLI](https://github.com/vectra-ai-research/Halberd/wiki/Halberd-CLI). Feel free to leverage the CLI for executing isolated techniques, building custom something or simply for your love of amazing dark terminals. (we all love options 😎)
