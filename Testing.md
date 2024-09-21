@@ -18,7 +18,7 @@ Multiple access tokens can be stored in Halberd and used interchangeably across 
 > If the dropdown is empty, it indicates you have not established access and have no available tokens. 
 3. Step 2 sets the token as the active EntraID/M365 token in Halberd. Any technique executed will use this access token to make subsequent graph requests.
 
-Note : You can change tokens between technique executions enabling executing one technique from one access and another technique from different access. 
+Note : You can switch tokens between technique executions, enabling executing one technique from one access and another technique from different access. 
 
 ### View Access Details
 1. Select a token from `Set Access` dropdown
@@ -36,6 +36,12 @@ Tokens can be deleted from the app if you no longer need them.
 AWS access is created and managed using [boto3](https://boto3.amazonaws.com/v1/documentation/api/latest/guide/session.html) sessions
 
 ### Select / Switch Session
+1. Navigate to `AWS - Access Info` section on `Access` page
+2. Select a available session from the `Set Access` dropdown
+> If the dropdown is empty, it indicates you have not established access and have no available sessions. 
+3. Step 2 sets the session as the active AWS session in Halberd. Any technique executed will use this session to make subsequent requests.
+
+Note : You can switch sessions between technique executions, enabling executing one technique from one session and another technique using different session. 
 
 ### View Session Details
 
