@@ -1,4 +1,4 @@
-# Access Halberd
+# Access Halberd Web App
 
 [Halberd](https://github.com/vectra-ai-research/Halberd) is used via an intuitive web application hosted locally. 
 
