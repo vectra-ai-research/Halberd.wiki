@@ -12,7 +12,7 @@
   * [M365](https://github.com/vectra-ai-research/Halberd/wiki/Module-Details#m365)
   * [AWS](https://github.com/vectra-ai-research/Halberd/wiki/Module-Details#aws)
 * [Usage](https://github.com/vectra-ai-research/Halberd/wiki/Usage)
-  * [Access Halberd](https://github.com/vectra-ai-research/Halberd/wiki/Usage#access-halberd)
+  * [Access Halberd](https://github.com/vectra-ai-research/Halberd/wiki/Access-Halberd)
   * [UI & Navigation](https://github.com/vectra-ai-research/Halberd/wiki/UI-&-Navigation)
   * [Managing Access](https://github.com/vectra-ai-research/Halberd/wiki/Managing-Access-in-Halberd)
   * [Halberd Components](https://github.com/vectra-ai-research/Halberd/wiki/Usage#halberd-components)
