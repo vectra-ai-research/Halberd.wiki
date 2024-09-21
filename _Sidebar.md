@@ -13,7 +13,7 @@
   * [AWS](https://github.com/vectra-ai-research/Halberd/wiki/Module-Details#aws)
 * [Usage](https://github.com/vectra-ai-research/Halberd/wiki/Usage)
   * [Access Halberd](https://github.com/vectra-ai-research/Halberd/wiki/Usage#access-halberd)
-  * [Managing Access](https://github.com/vectra-ai-research/Halberd/wiki/Usage#managing-access)
+  * [Managing Access](https://github.com/vectra-ai-research/Halberd/wiki/Managing-Access-in-Halberd)
   * [Halberd Components](https://github.com/vectra-ai-research/Halberd/wiki/Usage#halberd-components)
   * [Testing Use Cases - Examples](https://github.com/vectra-ai-research/Halberd/wiki/Testing-Use-Cases)
 * [Halberd CLI](https://github.com/vectra-ai-research/Halberd/wiki/Halberd-CLI)
