@@ -1,8 +1,10 @@
-# Access Halberd Web App
+Halberd can be used and interacted in two ways. There's no wrong choice here, it totally depends on your use case. 
 
-[Halberd](https://github.com/vectra-ai-research/Halberd) is used via an intuitive web application hosted locally. 
+The web app is the primary intended way to use Halberd, but you may choose to use the CLI for custom automations or simply for your love of amazing dark terminals. 
 
-Start testing by accessing the Halberd web app in your browser: 
-```
-http://127.0.0.1:8050/
-```
+1. [Halberd Web App (Preferred)](#)
+
+2. [Halberd CLI](#)
+
+(who doesn't love options 😎)
+
