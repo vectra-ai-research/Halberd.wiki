@@ -1,48 +1,71 @@
-# Halberd UI
 Halberd web app is intuitive and easy to navigate around (for most part 🙄). This document highlights different views / pages in the app. 
 
-## Halberd Home
+# Access Halberd
+
+[Halberd](https://github.com/vectra-ai-research/Halberd) is used via an intuitive web application hosted locally. 
+
+Start testing by accessing the Halberd web app in your browser: 
+```
+http://127.0.0.1:8050/
+```
+
+# Halberd Home (/)
 The home page is a landing page when you first access Halberd. It provides information about the app, matrix of available techniques and other information regarding the testing coverage. `Home` can be accessed by clicking on the Halberd logo from anywhere in the app.
 
-## Access
-This is the Halberd Access manager that allows users to view and manage access to various targets for testing. Users can view active tokens / sessions, their validity and associated privileges and also switch between them to execute different kinds of actions. 
+# Access (/access)
+This page is the Halberd Access Manager that allows to view and manage access to various targets for testing. 
+Users can view, set, and delete access to each target environment.
 
-## Attack
-The Attack view hosts all the execution modules to launch different techniques against a target environment. 
+# Attack (/attack)
+The Attack view hosts all the attack technique modules to run testing against a target environment. Various sections of the attack page are described below -
 
-#### Attack Tabs
-The Attack view has tabs for each attack surface (Entra ID, M365, Azure, AWS) available in Halberd. Users can freely switch between running techniques from different attack surfaces. 
+### Attack Tabs
+The Attack view has tabs for each attack surface (Entra ID / M365 / Azure / AWS) available in Halberd. Users can freely switch between running techniques against different attack surfaces. 
 
-#### Tactics Drop Down
-The dropdown under each tab lists tactics available for each attack surface. Tactics follow [MITRE ATT&CK](https://attack.mitre.org/matrices/enterprise/cloud/) framework wherever applicable. For techniques not listed in ATT&CK, we categorize them into tactics that make the most logical sense. 
+### Tactics Drop Down
+The dropdown lists tactics available specifically for each attack surface. Tactics follow [MITRE ATT&CK](https://attack.mitre.org/matrices/enterprise/cloud/) framework wherever applicable. Techniques not listed in ATT&CK are categorize into tactics that make the most logical sense. 
 
-#### Techniques
-Halberd Techniques are auto populated based on the attack surface and tactics selected by the user. Techniques are executable modules that can be used to test against an environment. Selecting a technique displays the config for the technique required to execute it. To execute a technique users can input the required config and hit `Execute Technique` button. To learn more about a technique users can click on `About Technique` button which brings up the information pane.  
+### Technique Options
+Halberd Techniques are auto populated based on the attack surface and tactics selected by the user. Techniques are executable modules that can be used to test an environment. Selecting a technique displays the config required to execute the technique. 
 
-Note: Some techniques may not require any input from the user apart from an active access session.
+### Technique Configurator
+Each technique has its own specific configurations. Halberd web app provides an easy way to configure techniques by asking users to input the least required parameters. 
 
-#### Response  
-The Response view displays the output of an executed technique. This includes the response from a successful execution and any associated errors. Outputs for most techniques are formatted and parsed for easy understanding of user. Each technique is written to handle its response based on what's important for the specific technique. Halberd parses and displays the response accordingly. 
+* Required fields are indicated with an * 
+* Optional fields have a default value configured which are displayed in the input field. Users can click on the optional field and change the value. 
 
-## Recon
+> Note : There maybe techniques that do not require any inputs from user apart from an active session (think most recon techniques).
+
+### Technique Actions
+There are 3 main actions on a technique - 
+* Execute Technique - Press the `Execute Technique` button to execute the technique with the inputs configured. 
+
+* About Technique - Press the `About Technique` button to learn more about the selected technique. 
+
+* Add to Playbook - Press the `Add to Playbook` button to add the technique along with the configured inputs as a step in a Halberd playbook.  
+
+### Response  
+The Response section displays the output of an executed technique. This includes the response from a successful execution and any associated error messages. Outputs for most techniques are formatted and parsed automatically for easy understanding.
+
+The download button lets users download the entire raw response from the technique execution for offline analysis. 
+
+# Recon (/recon)
 The Recon view hosts numerous reconnaissance dashboards that allow for fast and easy recon activity. This includes interactive graphs to data dashboards. Users can target an identity, role or any other resource to recon in the target environment. Halberd will execute a collection of automated recons in the background to gather useful information related to the resource. 
 
-Note: New `RECON` dashboards are constantly added and existing ones are updated to provide richer information. 
+Note: New `RECON` dashboards are constantly added and existing ones are updated to provide useful information and enable different use cases. 
 
-## Trace
+# Automator (/automator)
+
+Automator allows managing & executing attack playbooks for easier and faster security testing. Automator visualizes playbooks and provides options to execute or schedule the playbook.
+
+> Playbooks are a sequence of attack techniques that can emulate an attacker behavior, a known incident or a testing plan.  
+
+Users can **view**, **edit**, **create**, **delete**, **import** and **export** Halberd playbooks.
+
+# Trace (/attack-trace)
 
 Trace view offers reporting and tracking of Halberd's activity. Halberd logs attack techniques executed along with the technique information. 
 
-Users can **view** and **download** the trace report directly from the Trace view. The report is in HTML format.
+Users can **view** and **download** the logs directly from the Trace view. 
 
-From the top navigation bar, navigate to `Trace`. 
-
-Click on `Download Trace` to download a local copy of the activity trace. 
-
-## Automator
-
-Automator allows managing & executing attack testing playbooks. Automator visualizes playbooks and provides options to execute or schedule the playbook.
-
-- Playbooks are a sequence of attack techniques that emulate an attacker behavior, a known incident or a testing plan.  
-
-Users can **view**, **edit**, **create**, **delete**, **import** and **export** Halberd playbooks.
+Click on `Download Report` to download a HTML report of analysis of all the activities executed using Halberd. 
