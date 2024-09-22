@@ -14,7 +14,7 @@
 * [Usage](https://github.com/vectra-ai-research/Halberd/wiki/Usage)
   * [Access Halberd](https://github.com/vectra-ai-research/Halberd/wiki/Access-Halberd)
   * [UI & Navigation](https://github.com/vectra-ai-research/Halberd/wiki/UI-&-Navigation)
-  * [Execute Attacks](https://github.com/vectra-ai-research/Halberd/wiki/Execute-Attacks)
+  * [Execute Attack Techniques](https://github.com/vectra-ai-research/Halberd/wiki/Execute-Attack-Techniques)
   * [Manage Access](https://github.com/vectra-ai-research/Halberd/wiki/Manage-Access)
   * [Testing Use Cases - Examples](https://github.com/vectra-ai-research/Halberd/wiki/Testing-Use-Cases)
 * [Halberd CLI](https://github.com/vectra-ai-research/Halberd/wiki/Halberd-CLI)
