@@ -8,9 +8,9 @@ Note: We are working on adding more information and resources to this space to m
 
 # Areas of Focus
 
-### 1. New Attack Modules
+### 1. Increase Coverage
 
-Add new attack technique modules to the tool. These are techniques adversaries use as part of their attack against a target environment. 
+Add new attack techniques to Halberd. These are techniques adversaries use as part of their attack against a cloud environment. 
 
 Eg: [Credential Access : Brute Force](https://attack.mitre.org/techniques/T1110/)
 
@@ -18,11 +18,11 @@ Eg: [Credential Access : Brute Force](https://attack.mitre.org/techniques/T1110/
 
 ### 2. Easier Deployment
 
-Contribute by using, testing and reporting issues of the tool. Improve the source code and packaging to make it easy to deploy and start using across various environments.
+Contribute by using, testing and reporting issues of the tool. Improve the source code and packaging to make it easy to deploy and start using across various environments as easily and as quickly as possible.
 
 ### 3. New Tool Capabilities
 
-Add new capabilities such as modules to gather pre-requisite information for executing an attack, useful visualizations, reporting capabilities, etc. that make understanding, performing & responding to security testing easier and faster.
+Add new capabilities such as supporting techniques to main techniques, powerful visualizations, reporting capabilities, etc. that make understanding, performing & responding to security testing easier and faster.
 
 # Report Bugs
 
