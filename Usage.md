@@ -1,4 +1,4 @@
-Halberd enables easy and fast security testing via a simple & intuitive interface. Against my belief that its the easiest thing to understand and that it doesn't require any documentation, here's one detailing everything about using Halberd - 
+Halberd enables easy and fast security testing via a simple & intuitive interface. Against my belief that its the easiest thing to understand 🙄 and that it doesn't require any documentation, here's one detailing everything about using Halberd - 
 
 1. [Access Halberd](https://github.com/vectra-ai-research/Halberd/wiki/Access-Halberd)
 2. [UI & Navigation](https://github.com/vectra-ai-research/Halberd/wiki/UI-&-Navigation)
