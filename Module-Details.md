@@ -2,92 +2,95 @@
 ```
 Attack Surface : Entra ID, M365, AWS, Azure
 
-Total Unique Modules : 71
+Total Unique Techniques : 71
 ```
-> Note: Only unique modules are listed in each category. Modules overlap across multiple categories. 
+> Note: Only unique techniques are listed in each tactic. Techniques overlap across multiple tactics. 
 
 # Entra ID
 ## Initial Access
-* Delegated Access (Username / Password)
+* Establish Access via Device Code Flow
+* Establish Access As User - Delegated Access
+* Establish Access As App
 * Password Spray
-* Brute force Graph Access Token
-* Brute force Password
-* Entra ID App Only Access
-* Entra ID Device Code Flow
-* Entra ID Direct Token Access
+* Bruteforce Password
+* Bruteforce Graph Apps - Delegated Access
+
+## Lateral Movement
+* Establish Access With Token
 
 ## Defense Evasion
-* Modify Trusted IP Configuration
+* Add Trusted IP Configuration
 
 ## Discovery
 * Recon Tenant Info
-* Recon User Accounts
-* Recon Groups
-* Recon Applications
-* Recon Directory Roles
-* Recon Conditional Access Policies
-* Recon User One Drive
-* Recon SharePoint Sites
+* Check User Validity
+* Enumerate Users
+* Enumerate Apps
+* Enumerate Directory Roles
+* Enumerate Groups
+* Enumerate Conditional Access Policies
+* Enumerate Users One Drive
+* Enumerate Sharepoint Sites
 
 ## Privilege Escalation
 * Add User to Group
-* Assign Directory Role to User
-* Generate Application Credentials
+* Assign Directory Role
+* Generate App Credentials
 
 ## Persistence
-* Create Backdoor Account in Tenant
-* Invite External User to Tenant
+* Create Backdoor Account
+* Invite External User
 * Create New Application
 
 ## Impact
-* Remove User Account
+* Remove Account Access
 
 # M365
 ## Collection
-* Search User Outlook Messages
-* Exfil User Mailbox
-* Search User Teams Chat
-* Search User SP One Drive
-* Setup Email Forwarding Rule
+* Deploy Email Forwarding Rule
+* Exfil Users Mailbox
+* Search Outlook Messages
+* Search Teams Chat
 * Search Teams Messages
+* Search User One Drive
 
 ## Defense Evasion
-* Setup Email Deletion Rule
+* Deploy Email Deletion Rule
 
 ## Lateral Movement
-* Send Email (Spear-Phishing)
+* Send Outlook email
 
 # AWS
 ## Initial Access
-* AWS Access
+* Establish Access
 
 ## Discovery
-* List Buckets
-* Get Bucket ACL
-* List Bucket Objects
-* List IAM Roles
-* List DynamoDB Tables
+* Recon IAM User Info
+* Recon Account Authorization Info
+* Enumerate IAM Users
+* Enumerate IAM Roles
+* Enumerate IAM Policies
+* Enumerate S3 Buckets
+* Enumerate S3 Bucket Objects
+* Get S3 Bucket ACL
 * Enumerate EC2 Instances
-* Recon IAM Users
-* Recon IAM Policies
-* Recon Account Authorization Details
-* Recon User Details
+* Enumerate Dynamo DB Tables
 
 ## Privilege Escalation
 * Assume Role
 
 ## Collection
-* Exfil S3 Bucket
+* Exfiltrate S3 Bucket
 
 ## Impact
 * Delete S3 Bucket
-* Delete Bucket Objects
+* Delete S3 Bucket Object
 * Delete DynamoDB Table
 
 # Azure
 ## Initial Access
-* Credential Access - Azure CLI
-* Service Principal Access - Azure CLI
+* Establish Access As User
+* Establish Access As App
 * Password Spray
 
 ## Discovery
@@ -103,9 +106,9 @@ Total Unique Modules : 71
 * VM - Execute Scripts/Commands
 
 ## Privilege Escalation
-* Elevate Azure Access for Global Admin
-* Assign Azure Role
-* Modify Access Key Vault
+* Elevate Access From EntraID
+* Assign Role
+* Modify Key Vault Access
 
 ## Defense Evasion
 * Create New Resource Group
@@ -122,4 +125,4 @@ Total Unique Modules : 71
 * Share Storage Account Container
 
 ## Impact
-* Delete Azure VM
+* Delete VM
