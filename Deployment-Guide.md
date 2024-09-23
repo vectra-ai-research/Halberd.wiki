@@ -1,6 +1,8 @@
 
 Deploying Halberd is super easy (but hey its ok if its a star-crossed day 🤷🏻‍♂️). 
 
+Halberd is supported on [Linux](https://github.com/vectra-ai-research/Halberd/wiki/Deployment-Guide/#linux--macos-deployment), [macOS](https://github.com/vectra-ai-research/Halberd/wiki/Deployment-Guide/#linux--macos-deployment) & [Windows](https://github.com/vectra-ai-research/Halberd/wiki/Deployment-Guide/#windows-deployment). Checkout the deployment guide for each platform and make sure to review the pre-requisites first.
+
 ## Prerequisites
 * Python3
   * [Linux](https://www.python.org/downloads/source/)
@@ -9,8 +11,6 @@ Deploying Halberd is super easy (but hey its ok if its a star-crossed day 🤷�
 * [pip](https://pip.pypa.io/en/stable/getting-started/)
 * [Git](https://git-scm.com/downloads) - Optional
   * To get Halberd without Git, download it directly from [GitHub here](https://github.com/vectra-ai-research/Halberd/archive/refs/heads/main.zip)
-
-Halberd can be installed in few minutes. Halberd is supported on [Linux](https://github.com/vectra-ai-research/Halberd/wiki/Deployment-Guide/#linux--macos-deployment), [macOS](https://github.com/vectra-ai-research/Halberd/wiki/Deployment-Guide/#linux--macos-deployment) & [Windows](https://github.com/vectra-ai-research/Halberd/wiki/Deployment-Guide/#windows-deployment). Checkout the deployment guide for each platform. 
 
 ## Windows Deployment
 
