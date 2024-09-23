@@ -2,7 +2,7 @@
 ```
 Attack Surface : Entra ID, M365, AWS, Azure
 
-Total Unique Techniques : 71
+Total Unique Techniques : 73
 ```
 > Note: Only unique techniques are listed in each tactic. Techniques overlap across multiple tactics. 
 
@@ -27,6 +27,7 @@ Total Unique Techniques : 71
 * Enumerate Users
 * Enumerate Apps
 * Enumerate Directory Roles
+* Enumerate Application Permissions
 * Enumerate Groups
 * Enumerate Conditional Access Policies
 * Enumerate Users One Drive
@@ -36,6 +37,7 @@ Total Unique Techniques : 71
 * Add User to Group
 * Assign Directory Role
 * Generate App Credentials
+* Assign App Permission
 
 ## Persistence
 * Create Backdoor Account
