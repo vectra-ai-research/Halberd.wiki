@@ -24,6 +24,12 @@ Scope : [keep default]
 
 > Note: As expected, _Initial Access_ techniques do not require an active session. However, for any other technique, please ensure you have the required access available and set in the `Access` view.
 
+## Configuring Techniques
+To configure an attack technique - 
+1. Provide inputs for all required field in the technique configuration. Required fields are indicated by * next to field name.
+2. All optional fields (without *) have a default value configured for them. The default value is displayed inside the input field.
+3. The default value can be changed by entering a new input if needed. 
+
 ## Sample Screenshot
 
 ![Example of Executing Technique in Halberd](https://github.com/openrec0n/Halberd-Media-Assets/blob/main/Media/uc_abusing_hidden_roles/executing_technique_example.png)
