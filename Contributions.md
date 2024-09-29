@@ -1,10 +1,12 @@
 Hi, looks like you got some cool ideas 😎
 
-Everyone is welcome to use, review and contribute to the tool development. Let's join forces to make security testing simple, fast and effective. Hard problems need easier solutions!
+Everyone is welcome to use, review and contribute to the tool development. Let's join forces to democratize effective security testing. Hard problems need easier solutions!
 
 As we all think of improvements and new capabilities to add to Halberd, use the goal of [simple, fast & effective](https://github.com/vectra-ai-research/Halberd/wiki#mission-) security testing as the guiding principle. 
 
-Note: We are working on adding more information and resources to this space to make contributions easier. 
+Checkout [development focus areas](https://github.com/vectra-ai-research/Halberd/wiki/Development-Focus-Areas)
+
+> Note: Expect to see more information and resources on this space to make contributions & reporting easier. 
 
 ## Report Bugs
 
