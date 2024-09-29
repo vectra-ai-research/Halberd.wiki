@@ -1,6 +1,6 @@
 ![Halberd Logo Banner](https://github.com/openrec0n/Halberd-Media-Assets/blob/main/Media/uc_abusing_hidden_roles/halberd_logo_banner.jpg)
 
-Halberd is an open-source security testing tool that enables cyber security professionals to proactively assess their security by executing a comprehensive array of attack techniques across multiple cloud environments.
+Halberd is an open-source multi-cloud security testing tool that enables cyber security professionals to proactively assess their security by executing a comprehensive array of attack techniques across multiple cloud environments.
 
 Halberd's intuitive web interface makes effective security testing easier than ever.
 
