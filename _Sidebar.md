@@ -19,7 +19,7 @@
   * [Testing Use Cases - Examples](https://github.com/vectra-ai-research/Halberd/wiki/Testing-Use-Cases)
 * [Halberd CLI](https://github.com/vectra-ai-research/Halberd/wiki/Halberd-CLI)
 * [Contributions](https://github.com/vectra-ai-research/Halberd/wiki/Contributions)
-  * [Areas of Focus](https://github.com/vectra-ai-research/Halberd/wiki/Contributions#areas-of-focus)
+  * [Development Focus Areas](https://github.com/vectra-ai-research/Halberd/wiki/Development-Focus-Areas)
   * [Bug Reporting](https://github.com/vectra-ai-research/Halberd/wiki/Contributions#report-bugs)
 * [FAQ](https://github.com/vectra-ai-research/Halberd/wiki/FAQ)
 * [Additional Resources](https://github.com/vectra-ai-research/Halberd/wiki/Additional-(Amazing)-Resources)
