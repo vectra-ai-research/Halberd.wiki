@@ -1,3 +1,5 @@
+Want to help turn this rough-hewn stick into a gleaming masterpiece? Here's my 'To-Forge' list. Grab your digital anvil and let's start hammering away!
+
 > Note: Related GitHub issues to these areas will be linked in future
 
 **1. Increase testing coverage**
