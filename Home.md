@@ -1,6 +1,6 @@
 # Halberd
 
-Halberd is an open-source security testing tool that enables cyber security professionals to proactively assess their security measures by executing a comprehensive array of attack techniques across multiple surfaces.
+Halberd is an open-source security testing tool that enables cyber security professionals to proactively assess their security by executing a comprehensive array of attack techniques across multiple cloud environments.
 
 Halberd's intuitive web interface makes effective security testing easier than ever.
 
