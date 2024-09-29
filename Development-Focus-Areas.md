@@ -30,3 +30,7 @@ Implement better reporting capabilities with more options to generate useful rep
 **6. Recon Dashboards**
 
 Add new `Recon` dashboards with useful recon actions. 
+
+**7. Halberd UI/UX improvements**
+
+A major focus is to continuously improve the overall user experience of the Halberd web app to make it easier for everyone to understand what to do, how to do it, and what's happening in the background.  
