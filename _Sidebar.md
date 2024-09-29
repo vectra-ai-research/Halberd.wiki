@@ -1,6 +1,5 @@
 # Halberd Wiki
-* [Home](https://github.com/vectra-ai-research/Halberd/wiki)
-  * [Halberd](https://github.com/vectra-ai-research/Halberd/wiki#halberd)
+* [Halberd](https://github.com/vectra-ai-research/Halberd/wiki)
   * [Wiki](https://github.com/vectra-ai-research/Halberd/wiki#wiki-)
   * [Mission](https://github.com/vectra-ai-research/Halberd/wiki#mission-)
 * [Deployment Guide](https://github.com/vectra-ai-research/Halberd/wiki/Deployment-Guide)
