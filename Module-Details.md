@@ -2,7 +2,7 @@
 ```
 Attack Surface : Entra ID, M365, AWS, Azure
 
-Total Unique Techniques : 73
+Total Unique Techniques : 82
 ```
 > Note: Only unique techniques are listed in each tactic. Techniques overlap across multiple tactics. 
 
@@ -77,12 +77,24 @@ Total Unique Techniques : 73
 * Get S3 Bucket ACL
 * Enumerate EC2 Instances
 * Enumerate Dynamo DB Tables
+* Enumerate Cloud Trail Logs
+* Enumerate GuardDuty Detectors
+* Recon Risky IAM Policy User
+* Recon EC2 Over Permissive Security Groups
+* Recon S3 Public Buckets
+
+## Defense Evasion
+* Disable CloudTrail Logging
+* Modify Guard Duty Trusted IP
 
 ## Privilege Escalation
 * Assume Role
 
 ## Collection
 * Exfiltrate S3 Bucket
+
+## Exfiltration
+* Expose S3 Bucket Public
 
 ## Impact
 * Delete S3 Bucket
