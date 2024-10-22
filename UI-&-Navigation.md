@@ -13,6 +13,9 @@ The Attack view hosts all the attack technique modules to run testing against a 
 ### Attack Tabs
 The Attack view has tabs for each attack surface (Entra ID / M365 / Azure / AWS) available in Halberd. Users can freely switch between running techniques against different attack surfaces. 
 
+### Access Button
+The access button is a dynamic button that indicates whether a valid access is available to the target tenant (Red - No access / Green - Valid Access). Clicking on the button opens a modal to reveal detailed information about the access and allows users to manage access.  
+
 ### Tactics Drop Down
 The dropdown lists tactics available specifically for each attack surface. Tactics follow [MITRE ATT&CK](https://attack.mitre.org/matrices/enterprise/cloud/) framework wherever applicable. Techniques not listed in ATT&CK are categorize into tactics that make the most logical sense. 
 
