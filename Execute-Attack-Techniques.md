@@ -32,4 +32,4 @@ To configure an attack technique -
 
 ## Sample Screenshot
 
-![Example of Executing Technique in Halberd](https://github.com/openrec0n/Halberd-Media-Assets/blob/main/Media/uc_abusing_hidden_roles/executing_technique_example.png)
+![Example of Executing Technique in Halberd](https://github.com/openrec0n/Halberd-Media-Assets/blob/main/Media/exec_technique_example.png)
