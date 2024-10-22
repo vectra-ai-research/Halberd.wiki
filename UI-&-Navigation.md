@@ -4,6 +4,8 @@ Halberd web app is intuitive and easy to navigate around (for most part 🙄). T
 The home page is a landing page when you first access Halberd. It provides information about the app, matrix of available techniques and other information regarding the testing coverage. `Home` can be accessed by clicking on the Halberd logo from anywhere in the app.
 
 # Access (/access)
+> Note: This is only available on older versions. In newer version access management is part of Attack
+
 This page is the Halberd Access Manager that allows to view and manage access to various targets for testing. 
 Users can view, set, and delete access to each target environment.
 
