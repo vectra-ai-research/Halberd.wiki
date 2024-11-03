@@ -11,3 +11,5 @@ Check out these useful tools & resources for your security testing -
 * [AzureHound](https://github.com/BloodHoundAD/AzureHound)
 
 * [Pacu](https://github.com/RhinoSecurityLabs/pacu)
+
+* [Stratus Red Team](https://stratus-red-team.cloud)
