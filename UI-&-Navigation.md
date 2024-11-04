@@ -3,12 +3,6 @@ Halberd web app is intuitive and easy to navigate around (for most part 🙄). T
 # Halberd Home (/)
 The home page is a landing page when you first access Halberd. It provides information about the app, matrix of available techniques and other information regarding the testing coverage. `Home` can be accessed by clicking on the Halberd logo from anywhere in the app.
 
-# Access (/access)
-> Note: This is only available on older versions. In newer version access management is part of Attack
-
-This page is the Halberd Access Manager that allows to view and manage access to various targets for testing. 
-Users can view, set, and delete access to each target environment.
-
 # Attack (/attack)
 The Attack view hosts all the attack technique modules to run testing against a target environment. Various sections of the attack page are described below -
 
@@ -58,7 +52,18 @@ Automator allows managing & executing attack playbooks for easier and faster sec
 
 Users can **view**, **edit**, **create**, **delete**, **import** and **export** Halberd playbooks.
 
+# Attack History
+Attack History allows users to view execution logs and outputs of all technique executions. 
+
+## [Deprecated]
+# Access (/access)
+> Note: This is only available on older versions. In newer version access management is part of Attack
+
+This page is the Halberd Access Manager that allows to view and manage access to various targets for testing. 
+Users can view, set, and delete access to each target environment.
+
 # Trace (/attack-trace)
+> Note: This is only available on older versions. In newer version access management is part of Attack
 
 Trace view offers reporting and tracking of Halberd's activity. Halberd logs attack techniques executed along with the technique information. 
 
