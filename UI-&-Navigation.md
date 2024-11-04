@@ -52,6 +52,9 @@ Automator allows managing & executing attack playbooks for easier and faster sec
 
 Users can **view**, **edit**, **create**, **delete**, **import** and **export** Halberd playbooks.
 
+# Analyse (/attack-analyse)
+Analyse page shows an intuitive analysis dashboard that processes all attack executions and provides valuable insights into the performed testing. 
+
 # Attack History
 Attack History allows users to view execution logs and outputs of all technique executions. 
 
