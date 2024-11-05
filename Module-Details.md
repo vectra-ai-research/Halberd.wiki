@@ -2,7 +2,7 @@
 ```
 Attack Surface : Entra ID, M365, AWS, Azure
 
-Total Unique Techniques : 82
+Total Unique Techniques : 88
 ```
 > Note: Only unique techniques are listed in each tactic. Techniques overlap across multiple tactics. 
 
@@ -114,6 +114,7 @@ Total Unique Techniques : 82
 * Enumerate Role Assignment
 * Enumerate Virtual Machine Scale Set
 * Enumerate VM in VMSS
+* Enumerate Storage Accounts
 
 ## Execution
 * VM - Deploy Malicious Extension
@@ -126,17 +127,22 @@ Total Unique Techniques : 82
 
 ## Defense Evasion
 * Create New Resource Group
-* Expose Storage Account Public
+* Enable Storage Account Public Access
+* Expose Storage Account Container Public
 * Abuse Azure Policy - Disable Logging
+* Disable Resource Diagnostic Logging
+* Disable Storage Account Firewall
 
 ## Credential Access
 * Dump Key Vault
 * Dump Automation Account
 * Dump Storage Account
 * Share VM Disk
+* Scan Logic Apps for Credentials
 
 ## Exfiltration
 * Share Storage Account Container
+* Generate Storage Account Container SAS
 
 ## Impact
 * Delete VM
