@@ -1,10 +1,9 @@
 Halberd provides four main views for conducting security testing and analysis in cloud environments. Each view serves a distinct purpose in your security testing workflow:
 
-1. [Attack](https://github.com/vectra-ai-research/Halberd/wiki/UI-%26-Navigation/#attack-view)
-1. [Recon](https://github.com/vectra-ai-research/Halberd/wiki/UI-%26-Navigation/#recon-view)
-1. [Automator](https://github.com/vectra-ai-research/Halberd/wiki/UI-%26-Navigation/#automator-view)
-1. [Analyse](https://github.com/vectra-ai-research/Halberd/wiki/UI-%26-Navigation/#analyse-view)
-
+1. [Attack](https://github.com/vectra-ai-research/Halberd/wiki/UI-&-Navigation#attack-view)
+2. [Recon](https://github.com/vectra-ai-research/Halberd/wiki/UI-&-Navigation#recon-view)
+3. [Automator](https://github.com/vectra-ai-research/Halberd/wiki/UI-&-Navigation#automator-view)
+4. [Analyse](https://github.com/vectra-ai-research/Halberd/wiki/UI-&-Navigation#analyse-view)
 
 # Attack View
 The core testing interface where you execute individual attack techniques against cloud targets.
@@ -74,9 +73,9 @@ A comprehensive dashboard for analyzing testing results and gaining insights.
 These views work together to provide a complete testing lifecycle:
 
 1. Use **Recon** to understand the target environment
-1. Execute individual techniques in **Attack** to validate findings
-1. Build automated sequences in **Automator** for repeated testing
-1. Review results and generate reports in **Analyse**
+2. Execute individual techniques in **Attack** to validate findings
+3. Build automated sequences in **Automator** for repeated testing
+4. Review results and generate reports in **Analyse**
 
 This integrated approach allows for both targeted testing of specific issues and comprehensive security assessments of cloud environments.
 
