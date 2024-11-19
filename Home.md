@@ -9,7 +9,7 @@ Leveraging Halberd, security teams can execute attack techniques such as cloud r
 Halberd [wiki](https://github.com/vectra-ai-research/Halberd/wiki) provides detailed information about the tool, its setup and usage.
 
 # Wiki 📄
-* [Deployment Guide](https://github.com/vectra-ai-research/Halberd/wiki/Setup) - Step-by-step guide to install and getting started with Halberd.
+* [Deployment Guide](https://github.com/vectra-ai-research/Halberd/wiki/Deployment-Guide) - Step-by-step guide to install and getting started with Halberd.
 * [Usage](https://github.com/vectra-ai-research/Halberd/wiki/Usage) - Helpful instruction on accessing and using Halberd along with other Halberd capabilities. 
 * [Module Details](https://github.com/vectra-ai-research/Halberd/wiki/Module-Details) - Details on Halberd attack modules  
 * [Contributions](https://github.com/vectra-ai-research/Halberd/wiki/Contributions) - Information on adding contributions to the project. 
