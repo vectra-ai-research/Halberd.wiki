@@ -14,3 +14,9 @@ If you cannot access the Halberd UI:
 * Browser cache: Try clearing browser cache or using incognito mode
 * Python environment: Ensure all dependencies are installed
 * Process conflicts: Check for other running instances of Halberd
+
+# Getting Help
+If you encounter issues accessing Halberd:
+1. Check the terminal output for error messages
+2. Visit the [GitHub Issues](https://github.com/vectra-ai-research/halberd/issues) page
+3. Ensure all [prerequisites](https://github.com/vectra-ai-research/halberd) are met
