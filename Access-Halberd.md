@@ -40,3 +40,5 @@ Dash is running on http://127.0.0.1:8050/
    * Welcome message
    * Attack matrix
    * Technique count
+
+[UI & Navigation ->](https://github.com/vectra-ai-research/Halberd/wiki/UI-&-Navigation)
