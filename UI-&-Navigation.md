@@ -1,75 +1,83 @@
-Halberd web app is intuitive and easy to navigate around (for most part 🙄). This document highlights different views / pages in the app. 
+Halberd provides four main views for conducting security testing and analysis in cloud environments. Each view serves a distinct purpose in your security testing workflow:
 
-# Halberd Home (/)
-The home page is a landing page when you first access Halberd. It provides information about the app, matrix of available techniques and other information regarding the testing coverage. `Home` can be accessed by clicking on the Halberd logo from anywhere in the app.
+1. [Attack](https://github.com/vectra-ai-research/Halberd/wiki/UI-%26-Navigation/#attack-view)
+1. [Recon](https://github.com/vectra-ai-research/Halberd/wiki/UI-%26-Navigation/#recon-view)
+1. [Automator](https://github.com/vectra-ai-research/Halberd/wiki/UI-%26-Navigation/#automator-view)
+1. [Analyse](https://github.com/vectra-ai-research/Halberd/wiki/UI-%26-Navigation/#analyse-view)
 
-# Attack (/attack)
-The Attack view hosts all the attack technique modules to run testing against a target environment. Various sections of the attack page are described below -
 
-### Attack Tabs
-The Attack view has tabs for each attack surface (Entra ID / M365 / Azure / AWS) available in Halberd. Users can freely switch between running techniques against different attack surfaces. 
+# Attack View
+The core testing interface where you execute individual attack techniques against cloud targets.
 
-### Access Button
-The access button is a dynamic button that indicates whether a valid access is available to the target tenant (Red - No access / Green - Valid Access). Clicking on the button opens a modal to reveal detailed information about the access and allows users to manage access.  
+## Key Features:
+* **Multi-Cloud Support:** Dedicated tabs for Entra ID, M365, Azure, and AWS
+* **MITRE ATT&CK Integration:** Techniques organized by MITRE tactics
+* **Dynamic Access Management:** Real-time access status and credentials management
+* **Flexible Configuration:** Customizable parameters for each technique
+* **Immediate Feedback:** Structured output display with formatted results
+* **Playbook Integration:** Add techniques directly to playbooks for automation
 
-### Tactics Drop Down
-The dropdown lists tactics available specifically for each attack surface. Tactics follow [MITRE ATT&CK](https://attack.mitre.org/matrices/enterprise/cloud/) framework wherever applicable. Techniques not listed in ATT&CK are categorize into tactics that make the most logical sense. 
+## Common Uses:
+* Running individual attack techniques
+* Testing specific security controls
+* Exploratory security testing
+* Validating security configurations
 
-### Technique Options
-Halberd Techniques are auto populated based on the attack surface and tactics selected by the user. Techniques are executable modules that can be used to test an environment. Selecting a technique displays the config required to execute the technique. 
+# Recon View
+An intelligence gathering interface that provides rapid reconnaissance capabilities across cloud environments.
 
-### Technique Configurator
-Each technique has its own specific configurations. Halberd web app provides an easy way to configure techniques by asking users to input the least required parameters. 
+## Key Features:
+* **Interactive Dashboards:** Visual exploration of cloud resources and relationships
+* **Entity Mapping:** Relationship mapping between cloud resources
+* **Role Analysis:** Deep dive into roles, permissions and access patterns
+* **User Intelligence:** Detailed user information and access analysis
 
-* Required fields are indicated with an * 
-* Optional fields have a default value configured which are displayed in the input field. Users can click on the optional field and change the value. 
+## Common Uses:
+* Mapping attack surface
+* Understanding resource relationships
+* Access pattern analysis
+* Discovery of potential attack paths
 
-> Note : There maybe techniques that do not require any inputs from user apart from an active session (think most recon techniques).
+# Automator View
+The automation hub for creating and managing attack sequences through playbooks.
 
-### Technique Actions
-There are 3 main actions on a technique - 
-* Execute Technique - Press the `Execute Technique` button to execute the technique with the inputs configured. 
+## Key Features:
+* **Visual Playbook Builder:** Graphical creation of attack sequences
+* **Scheduling:** Automated execution of playbooks
+* **Import/Export:** Share and reuse playbooks
+* **Execution Controls:** Manage playbook runs and view results
+* **Step Configuration:** Customize each step's parameters and timing
 
-* About Technique - Press the `About Technique` button to learn more about the selected technique. 
+## Common Uses:
+* Automating complex attack chains
+* Red team engagement automation
+* Regular security testing
+* Incident simulation
 
-* Add to Playbook - Press the `Add to Playbook` button to add the technique along with the configured inputs as a step in a Halberd playbook.  
+# Analyse View
+A comprehensive dashboard for analyzing testing results and gaining insights.
 
-### Response  
-The Response section displays the output of an executed technique. This includes the response from a successful execution and any associated error messages. Outputs for most techniques are formatted and parsed automatically for easy understanding.
+## Key Features:
+* **Attack Timeline:** Chronological view of all executions
+* **Success Metrics:** Analysis of technique success rates
+* **Coverage Analysis:** Understanding of testing coverage
+* **MITRE Mapping:** Alignment with MITRE tactics and techniques
+* **Export Capabilities:** Generate detailed reports
 
-The download button lets users download the entire raw response from the technique execution for offline analysis. 
+## Common Uses:
+* Reviewing testing coverage
+* Identifying successful attack paths
+* Generating reports
+* Tracking testing progress
 
-# Recon (/recon)
-The Recon view hosts numerous reconnaissance dashboards that allow for fast and easy recon activity. This includes interactive graphs to data dashboards. Users can target an identity, role or any other resource to recon in the target environment. Halberd will execute a collection of automated recons in the background to gather useful information related to the resource. 
+# Workflow Integration
+These views work together to provide a complete testing lifecycle:
 
-Note: New `RECON` dashboards are constantly added and existing ones are updated to provide useful information and enable different use cases. 
+1. Use **Recon** to understand the target environment
+1. Execute individual techniques in **Attack** to validate findings
+1. Build automated sequences in **Automator** for repeated testing
+1. Review results and generate reports in **Analyse**
 
-# Automator (/automator)
+This integrated approach allows for both targeted testing of specific issues and comprehensive security assessments of cloud environments.
 
-Automator allows managing & executing attack playbooks for easier and faster security testing. Automator visualizes playbooks and provides options to execute or schedule the playbook.
-
-> Playbooks are a sequence of attack techniques that can emulate an attacker behavior, a known incident or a testing plan.  
-
-Users can **view**, **edit**, **create**, **delete**, **import** and **export** Halberd playbooks.
-
-# Analyse (/attack-analyse)
-Analyse page shows an intuitive analysis dashboard that processes all attack executions and provides valuable insights into the performed testing. 
-
-# Attack History
-Attack History allows users to view execution logs and outputs of all technique executions. 
-
-## [Deprecated]
-# Access (/access)
-> Note: This is only available on older versions. In newer version access management is part of Attack
-
-This page is the Halberd Access Manager that allows to view and manage access to various targets for testing. 
-Users can view, set, and delete access to each target environment.
-
-# Trace (/attack-trace)
-> Note: This is only available on older versions. In newer version access management is part of Attack
-
-Trace view offers reporting and tracking of Halberd's activity. Halberd logs attack techniques executed along with the technique information. 
-
-Users can **view** and **download** the logs directly from the Trace view. 
-
-Click on `Download Report` to download a HTML report of analysis of all the activities executed using Halberd. 
+> Remember: Always ensure you have proper authorization before conducting any security testing in cloud environments.
