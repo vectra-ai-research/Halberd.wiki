@@ -1,7 +1,5 @@
 # Halberd Wiki
 * [Halberd](https://github.com/vectra-ai-research/Halberd/wiki)
-  * [Wiki](https://github.com/vectra-ai-research/Halberd/wiki#wiki-)
-  * [Mission](https://github.com/vectra-ai-research/Halberd/wiki#mission-)
 * [Deployment Guide](https://github.com/vectra-ai-research/Halberd/wiki/Deployment-Guide)
   * [Prerequisites](https://github.com/vectra-ai-research/Halberd/wiki/Deployment-Guide#system-requirements)
   * [Installation Guide](https://github.com/vectra-ai-research/Halberd/wiki/Deployment-Guide#installation-guide-3-minutes)
