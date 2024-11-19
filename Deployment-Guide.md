@@ -1,86 +1,79 @@
+**Quick Start:** Halberd can be up and running in under 5 minutes! The setup process is straightforward and works seamlessly across Windows, macOS, and Linux.
 
-Deploying Halberd is super easy (but hey its ok if its a star-crossed day 🤷🏻‍♂️). 
+# System Requirements
 
-Halberd is supported on [Linux](https://github.com/vectra-ai-research/Halberd/wiki/Deployment-Guide/#linux--macos-deployment), [macOS](https://github.com/vectra-ai-research/Halberd/wiki/Deployment-Guide/#linux--macos-deployment) & [Windows](https://github.com/vectra-ai-research/Halberd/wiki/Deployment-Guide/#windows-deployment). Checkout the deployment guide for each platform and make sure to review the pre-requisites first.
+* **Python:** Version 3.8 or higher
+* **Memory:** 2GB minimum (4GB recommended)
+* **Storage:** 1GB free space
+* **Browser:** Any modern browser (Chrome, Firefox, Edge, or Safari)
 
-## Prerequisites
-* Python3
-  * [Linux](https://www.python.org/downloads/source/)
-  * [macOS](https://www.python.org/downloads/macos/)
-  * [Windows](https://www.python.org/downloads/windows/)
-* [pip](https://pip.pypa.io/en/stable/getting-started/)
-* [Git](https://git-scm.com/downloads) - Optional
-  * To get Halberd without Git, download it directly from [GitHub here](https://github.com/vectra-ai-research/Halberd/archive/refs/heads/main.zip)
+# Pre-Installation Steps (2 minutes)
 
-## Windows Deployment
+1. **Install Python** if not already installed:
+   * [Windows installer](https://www.python.org/downloads/windows/)
+   * [macOS installer](https://www.python.org/downloads/macos/)
+   * [Linux source](https://www.python.org/downloads/source/) (or use package manager)
+2. **Get Halberd** - choose one:
+   * Using Git: `git clone https://github.com/vectra-ai-research/Halberd.git`
+   * Direct download: [Download ZIP](https://github.com/vectra-ai-research/Halberd/archive/refs/heads/main.zip)
 
-### 1. Download or Clone from GitHub
-`$ git clone https://github.com/vectra-ai-research/Halberd.git`
+# Installation Guide (3 minutes)
+## Windows
+```
+# 1. Navigate to Halberd directory
+cd Halberd
 
-### 2. Move to Halberd Directory
-`$ cd Halberd`
+# 2. Create and activate virtual environment
+python -m venv venv
+.\venv\Scripts\activate
 
-### 3. Create & Activate Python Virtual Environment
-`$ python3 -m venv venv`
+# 3. Install dependencies
+pip install -r requirements.txt
 
-`$ .\venv\Scripts\activate`
+# 4. Install Azure CLI (required for Azure modules)
+# Download and run from: https://aka.ms/installazurecliwindowsx64
 
-### 4. Install dependencies
-`$ pip install -r requirements.txt`
+# 5. Launch Halberd
+python Halberd.py
+```
 
-### 5. Install Azure CLI
-1. Download the MSI installer from [Microsoft's official download page](https://aka.ms/installazurecliwindowsx64).
+## macOS/Linux
+```
+# 1. Navigate to Halberd directory
+cd Halberd
 
-1. Run the installer and follow the on-screen prompts.
+# 2. Create and activate virtual environment
+python3 -m venv venv
+source venv/bin/activate
 
-1. Restart any open command prompts.
-* See detailed instructions [here](https://learn.microsoft.com/en-us/cli/azure/install-azure-cli-windows?tabs=azure-cli)
+# 3. Install dependencies
+pip install -r requirements.txt
 
-### 6. Start Halberd
-`$ python Halberd.py`
+# 4. Install Azure CLI:
+# macOS:
+brew update && brew install azure-cli
+# Linux (Ubuntu/Debian):
+curl -sL https://aka.ms/InstallAzureCLIDeb | sudo bash
 
-## macOS Deployment
+# 5. Launch Halberd
+python3 Halberd.py
+```
 
-### 1. Download or Clone from GitHub
-`$ git clone https://github.com/vectra-ai-research/Halberd.git`
+# What's Next?
+Once launched, Halberd will be available in your browser. You'll see:
+* A modern web interface for cloud security testing
+* Ready-to-use attack modules for Azure, AWS, and Microsoft 365
+* Built-in analysis dashboard and reporting tools
 
-### 2. Move to Halberd Directory
-`$ cd Halberd`
+## Troubleshooting Tips
+* Ensure Python is in your system PATH
+* For virtual environment issues, try deactivating and reactivating
+* Azure CLI issues? Check the [official installation guide](https://docs.microsoft.com/en-us/cli/azure/install-azure-cli)
 
-### 3. Create & Activate Python Virtual Environment
-`$ python3 -m venv venv`
+## Platform-Specific Notes
+* **Windows:** Run PowerShell or Command Prompt as administrator if needed
+* **macOS:** Homebrew is recommended for Azure CLI installation
+* **Linux:** Different distributions may have varying Azure CLI installation methods. Check the [distribution-specific guide](https://learn.microsoft.com/en-us/cli/azure/install-azure-cli-linux)
 
-`$ source venv/bin/activate`
+Need help? Check our [GitHub Issues](https://github.com/vectra-ai-research/Halberd/issues) or start a discussion in Halberd community.
 
-### 4. Install dependencies
-`$ pip install -r requirements.txt`
-
-### 5. Install Azure CLI
-`$ brew update && brew install azure-cli`
-* See detailed instructions [here](https://learn.microsoft.com/en-us/cli/azure/install-azure-cli-macos)
-
-### 6. Start Halberd
-`$ python3 Halberd.py`
-
-## Linux Deployment
-
-### 1. Download or Clone from GitHub
-`$ git clone https://github.com/vectra-ai-research/Halberd.git`
-
-### 2. Move to Halberd Directory
-`$ cd Halberd`
-
-### 3. Create & Activate Python Virtual Environment
-`$ python3 -m venv venv`
-
-`$ source venv/bin/activate`
-
-### 4. Install dependencies
-`$ pip install -r requirements.txt`
-
-### 5. Install Azure CLI
-`$ curl -sL https://aka.ms/InstallAzureCLIDeb | sudo bash`
-* See distribution specific instructions [here](https://learn.microsoft.com/en-us/cli/azure/install-azure-cli-linux?pivots=apt)
-
-### 6. Start Halberd
-`$ python3 Halberd.py`
