@@ -2,7 +2,7 @@
 
 # System Requirements
 
-* **Python:** Version 3.8 or higher
+* **Python:** Version 3.8.x >= 3.12.x
 * **Memory:** 2GB minimum (4GB recommended)
 * **Storage:** 1GB free space
 * **Browser:** Any modern browser (Chrome, Firefox, Edge, or Safari)
