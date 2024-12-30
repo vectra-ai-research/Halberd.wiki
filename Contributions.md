@@ -26,7 +26,7 @@ Found issues in the tool? Great, area of improvement!
 ## Adding New Attack Techniques
 We especially welcome contributions that add new attack techniques to increase Halberd's testing coverage. When adding a new technique:
 
-* Ensure it aligns with one of the supported attack surfaces (Entra ID, M365, AWS, Azure)
+* Ensure it aligns with one of the supported attack surfaces (Entra ID, M365, AWS, Azure, GCP)
 * Follow the existing structure for implementing techniques
 * Include proper documentation and usage examples
 
