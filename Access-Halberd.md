@@ -4,7 +4,7 @@
 
 1. Launch Halberd
 ```
-python3 Halberd.py
+python3 run.py
 ```
 2. Open your web browser and navigate to:
 ```
@@ -30,7 +30,8 @@ To verify Halberd is running correctly:
 
 1. Check the terminal where you launched Halberd for:
 ```
-Dash is running on http://127.0.0.1:8050/
+Starting Halberd: Multi-Cloud Attack Tool server...
+Server starting on http://0.0.0.0:8050
 ```
 2. Look for initialization messages:
    * Application log file creation
