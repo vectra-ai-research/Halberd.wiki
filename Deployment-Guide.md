@@ -17,7 +17,7 @@
    * Using Git: `git clone https://github.com/vectra-ai-research/Halberd.git`
    * Direct download: [Download ZIP](https://github.com/vectra-ai-research/Halberd/archive/refs/heads/main.zip)
 
-# Installation Guide (3 minutes)
+# Installation Guide (~3 minutes)
 ## Windows
 ```
 # 1. Navigate to Halberd directory
@@ -34,7 +34,10 @@ pip install -r requirements.txt
 # Download and run from: https://aka.ms/installazurecliwindowsx64
 
 # 5. Launch Halberd
-python Halberd.py
+python run.py
+
+# 6. Access the interface at http://127.0.0.1:8050/
+
 ```
 
 ## macOS/Linux
@@ -56,19 +59,16 @@ brew update && brew install azure-cli
 curl -sL https://aka.ms/InstallAzureCLIDeb | sudo bash
 
 # 5. Launch Halberd
-python3 Halberd.py
-```
+python3 run.py
 
-# What's Next?
-Once launched, Halberd will be available in your browser. You'll see:
-* A modern web interface for cloud security testing
-* Ready-to-use attack modules for Azure, AWS, and Microsoft 365
-* Built-in analysis dashboard and reporting tools
+# 6. Access the interface at http://127.0.0.1:8050/
+```
 
 ## Troubleshooting Tips
 * Ensure Python is in your system PATH
 * For virtual environment issues, try deactivating and reactivating
 * Azure CLI issues? Check the [official installation guide](https://docs.microsoft.com/en-us/cli/azure/install-azure-cli)
+* Port occupied - Try launching halberd on a different port. Check port usage using netstat
 
 ## Platform-Specific Notes
 * **Windows:** Run PowerShell or Command Prompt as administrator if needed
