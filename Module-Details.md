@@ -2,7 +2,7 @@
 ```
 Attack Surface : Entra ID, M365, AWS, Azure
 
-Total Unique Techniques : 88
+Total Unique Techniques : 90
 ```
 > Note: Only unique techniques are listed in each tactic. Techniques overlap across multiple tactics. 
 
@@ -146,3 +146,7 @@ Total Unique Techniques : 88
 
 ## Impact
 * Delete VM
+
+# Azure
+## Initial Access
+* Establish Access As Service Account
