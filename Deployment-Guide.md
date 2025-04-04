@@ -38,9 +38,8 @@ python run.py
 
 # 6. Access the interface at http://127.0.0.1:8050/
 
-# 7. Optionally, to use the Halberd Attack Agent, checkout the setup [here](https://github.com/vectra-ai-research/Halberd/wiki/Deployment-Guide/#setup-halberd-attack-agent_).
-
 ```
+> Optionally, to use the Halberd Attack Agent, checkout the setup [here](https://github.com/vectra-ai-research/Halberd/wiki/Deployment-Guide/#setup-halberd-attack-agent_).
 
 ## macOS/Linux
 ```
@@ -64,9 +63,9 @@ curl -sL https://aka.ms/InstallAzureCLIDeb | sudo bash
 python3 run.py
 
 # 6. Access the interface at http://127.0.0.1:8050/
-
-# 7. Optionally, to use the Halberd Attack Agent, checkout the setup [here](https://github.com/vectra-ai-research/Halberd/wiki/Deployment-Guide/#setup-halberd-attack-agent_).
 ```
+
+> Optionally, to use the Halberd Attack Agent, checkout the setup [here](https://github.com/vectra-ai-research/Halberd/wiki/Deployment-Guide/#setup-halberd-attack-agent_).
 
 ## Setup Halberd Attack Agent
 Create a .env file in the Halberd project root directory:
