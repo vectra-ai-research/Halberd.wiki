@@ -39,7 +39,7 @@ python run.py
 # 6. Access the interface at http://127.0.0.1:8050/
 
 ```
-> Optionally, to use the Halberd Attack Agent, checkout the setup [here](https://github.com/vectra-ai-research/Halberd/wiki/Deployment-Guide/#setup-halberd-attack-agent_).
+> Optionally, to use the Halberd Attack Agent, checkout the setup [here](https://github.com/vectra-ai-research/Halberd/wiki/Deployment-Guide/#setup-halberd-attack-agent).
 
 ## macOS/Linux
 ```
@@ -65,7 +65,7 @@ python3 run.py
 # 6. Access the interface at http://127.0.0.1:8050/
 ```
 
-> Optionally, to use the Halberd Attack Agent, checkout the setup [here](https://github.com/vectra-ai-research/Halberd/wiki/Deployment-Guide/#setup-halberd-attack-agent_).
+> Optionally, to use the Halberd Attack Agent, checkout the setup [here](https://github.com/vectra-ai-research/Halberd/wiki/Deployment-Guide/#setup-halberd-attack-agent).
 
 ## Setup Halberd Attack Agent
 Create a .env file in the Halberd project root directory:
