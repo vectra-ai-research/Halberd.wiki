@@ -38,7 +38,7 @@ python run.py
 
 # 6. Access the interface at http://127.0.0.1:8050/
 
-# 7. Optionally, to use the Halberd Attack Agent, checkout the setup here.
+# 7. Optionally, to use the Halberd Attack Agent, checkout the setup [here](https://github.com/vectra-ai-research/Halberd/wiki/Deployment-Guide/#setup-halberd-attack-agent_).
 
 ```
 
@@ -65,8 +65,23 @@ python3 run.py
 
 # 6. Access the interface at http://127.0.0.1:8050/
 
-# 7. Optionally, to use the Halberd Attack Agent, checkout the setup here.
+# 7. Optionally, to use the Halberd Attack Agent, checkout the setup [here](https://github.com/vectra-ai-research/Halberd/wiki/Deployment-Guide/#setup-halberd-attack-agent_).
 ```
+
+## Setup Halberd Attack Agent
+Create a .env file in the Halberd project root directory:
+
+### Windows (cmd):
+echo ANTHROPIC_API_KEY=your_api_key_here > .env
+
+Windows (PowerShell):
+"ANTHROPIC_API_KEY=your_api_key_here" | Out-File -FilePath .env -Encoding utf8
+
+Linux/macOS:
+echo "ANTHROPIC_API_KEY=your_api_key_here" > .env
+
+Alternatively, create the file manually in your preferred text editor and add:
+ANTHROPIC_API_KEY=your_api_key_here
 
 ## Troubleshooting Tips
 * Ensure Python is in your system PATH
