@@ -7,11 +7,6 @@
     * [Windows](https://github.com/vectra-ai-research/Halberd/wiki/Deployment-Guide#windows)
   * [Troubleshoot](https://github.com/vectra-ai-research/Halberd/wiki/Deployment-Guide#troubleshooting-tips)
 * **[Module Details](https://github.com/vectra-ai-research/Halberd/wiki/Module-Details)**
-  * [Entra ID](https://github.com/vectra-ai-research/Halberd/wiki/Module-Details#entra-id)
-  * [M365](https://github.com/vectra-ai-research/Halberd/wiki/Module-Details#m365)
-  * [Azure](https://github.com/vectra-ai-research/Halberd/wiki/Module-Details#azure)
-  * [AWS](https://github.com/vectra-ai-research/Halberd/wiki/Module-Details#aws)
-  * [GCP](https://github.com/vectra-ai-research/Halberd/wiki/Module-Details#gcp)
 * **[Usage](https://github.com/vectra-ai-research/Halberd/wiki/Usage)**
   * [Access Halberd](https://github.com/vectra-ai-research/Halberd/wiki/Access-Halberd)
   * [UI & Navigation](https://github.com/vectra-ai-research/Halberd/wiki/UI-&-Navigation)
