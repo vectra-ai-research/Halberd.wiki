@@ -24,6 +24,6 @@
 * **[Contributions](https://github.com/vectra-ai-research/Halberd/wiki/Contributions)**
   * [Development Focus Areas](https://github.com/vectra-ai-research/Halberd/wiki/Development-Focus-Areas)
   * [Bug Reporting](https://github.com/vectra-ai-research/Halberd/wiki/Contributions#report-bugs)
-  * [Halberd Technique Development](https://github.com/vectra-ai-research/Halberd/wiki/Halberd-Technique-Development-Guide#contributing-guidelines)
+  * [Halberd Technique Development](https://github.com/vectra-ai-research/Halberd/wiki/Halberd-Technique-Development-Guide)
 * **[FAQ](https://github.com/vectra-ai-research/Halberd/wiki/FAQ)**
 * **[Additional Resources](https://github.com/vectra-ai-research/Halberd/wiki/Additional-(Amazing)-Resources)**
