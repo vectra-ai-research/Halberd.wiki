@@ -2,13 +2,13 @@ This comprehensive reference will guide you through creating effective and well-
 
 # Table of Contents
 
-1. [Introduction to Halberd Techniques](https://github.com/vectra-ai-research/Halberd/wiki/_new#introduction-to-halberd-techniques)
-2. [Technique Structure and Architecture](https://github.com/vectra-ai-research/Halberd/wiki/_new#technique-structure-and-architecture)
-3. [Writing Effective Technique Code](https://github.com/vectra-ai-research/Halberd/wiki/_new#writing-effective-technique-code)
-4. [Documentation and Metadata](https://github.com/vectra-ai-research/Halberd/wiki/_new#documentation-and-metadata)
-5. [Testing and Validation](https://github.com/vectra-ai-research/Halberd/wiki/_new#testing-and-validation)
-6. [Contributing Guidelines](https://github.com/vectra-ai-research/Halberd/wiki/_new#contributing-guidelines)
-7. [Templates and Examples](https://github.com/vectra-ai-research/Halberd/wiki/_new#templates-and-examples)
+1. [Introduction to Halberd Techniques](https://github.com/vectra-ai-research/Halberd/wiki/Halberd-Technique-Development-Guide#introduction-to-halberd-techniques)
+2. [Technique Structure and Architecture](https://github.com/vectra-ai-research/Halberd/wiki/Halberd-Technique-Development-Guide#technique-structure-and-architecture)
+3. [Writing Effective Technique Code](https://github.com/vectra-ai-research/Halberd/wiki/Halberd-Technique-Development-Guide#writing-effective-technique-code)
+4. [Documentation and Metadata](https://github.com/vectra-ai-research/Halberd/wiki/Halberd-Technique-Development-Guide#documentation-and-metadata)
+5. [Testing and Validation](https://github.com/vectra-ai-research/Halberd/wiki/Halberd-Technique-Development-Guide#testing-and-validation)
+6. [Contributing Guidelines](https://github.com/vectra-ai-research/Halberd/wiki/Halberd-Technique-Development-Guide#contributing-guidelines)
+7. [Templates and Examples](https://github.com/vectra-ai-research/Halberd/wiki/Halberd-Technique-Development-Guide#templates-and-examples)
 
 # Introduction to Halberd Techniques
 Halberd is an open-source multi-cloud security testing tool designed to emulate real-world attacks across various cloud platforms (Entra ID, M365, Azure, AWS, and GCP). Each technique in Halberd represents a specific attack method that security professionals can use to test their defenses.
