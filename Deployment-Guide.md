@@ -68,20 +68,10 @@ python3 run.py
 > Optionally, to use the Halberd Attack Agent, checkout the setup [here](https://github.com/vectra-ai-research/Halberd/wiki/Deployment-Guide/#setup-halberd-attack-agent).
 
 ## Setup Halberd Attack Agent
-Create a `.env` file in the Halberd project root directory and add Anthropic API key to it:
-```
-# Windows (cmd):
-echo ANTHROPIC_API_KEY=your_api_key_here > .env
-
-# Windows (PowerShell):
-"ANTHROPIC_API_KEY=your_api_key_here" | Out-File -FilePath .env -Encoding utf8
-
-# Linux/macOS:
-echo "ANTHROPIC_API_KEY=your_api_key_here" > .env
-
-# Alternatively, create the file manually in your preferred text editor and add:
-ANTHROPIC_API_KEY=your_api_key_here
-```
+1. [Generate API key](https://console.anthropic.com/settings/keys) from Anthropic's website
+2. Click on the settings icon in the Halberd navigation bar to expose the app settings
+3. Add & save your anthropic API key. 
+4. Your Halberd Attack Agent is ready!
 
 ## Troubleshooting Tips
 * Ensure Python is in your system PATH
