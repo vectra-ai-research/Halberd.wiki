@@ -50,13 +50,13 @@ docker run -d \
 
 # Manual Deployment
 
-# Pre-requisite
+### Pre-requisite
 
 * **Python:** Version 3.8.x >= 3.12.x
 * **Memory:** 4GB minimum (8GB recommended)
 * **Storage:** 1GB free space
 
-# Pre-Installation Steps (2 minutes)
+### Pre-Installation Steps (2 minutes)
 
 1. **Install Python** if not already installed:
    * [Windows installer](https://www.python.org/downloads/windows/)
@@ -66,8 +66,8 @@ docker run -d \
    * Using Git: `git clone https://github.com/vectra-ai-research/Halberd.git`
    * Direct download: [Download ZIP](https://github.com/vectra-ai-research/Halberd/archive/refs/heads/main.zip)
 
-## Installation Guide (~3 minutes)
-### Windows
+### Installation Guide (~3 minutes)
+#### Windows
 ```
 # 1. Navigate to Halberd directory
 cd Halberd
@@ -90,7 +90,7 @@ python run.py
 ```
 Optionally, [enable Halberd Attack Agent](https://github.com/vectra-ai-research/Halberd/wiki/Deployment-Guide/#enable-halberd-attack-agent)
 
-## macOS/Linux
+#### macOS/Linux
 ```
 # 1. Navigate to Halberd directory
 cd Halberd
@@ -124,6 +124,7 @@ Optionally, [enable Halberd Attack Agent](https://github.com/vectra-ai-research/
 
 ## Troubleshooting Tips
 * Ensure Python is in your system PATH
+* Ensure you are using python version 3.8>=3.12
 * For virtual environment issues, try deactivating and reactivating
 * Azure CLI issues? Check the [official installation guide](https://docs.microsoft.com/en-us/cli/azure/install-azure-cli)
 * Port occupied - Try launching halberd on a different port. Check port usage using netstat
