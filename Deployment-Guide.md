@@ -1,11 +1,60 @@
 **Quick Start:** Halberd can be up and running in under 5 minutes! The setup process is straightforward and works seamlessly across Windows, macOS, and Linux.
 
-# System Requirements
+# Docker Deployment
+```bash
+# Pull and run the latest version
+docker run -d --name halberd -p 8050:8050 ghcr.io/vectra-ai-research/halberd:main
+
+# Access the web interface
+open http://localhost:8050
+```
+
+#### Docker Compose
+
+```bash
+git clone https://github.com/vectra-ai-research/Halberd.git
+cd Halberd
+docker compose up -d
+```
+
+### Production Deployment
+
+```bash
+# With persistent storage
+docker run -d \
+  --name halberd \
+  -p 8050:8050 \
+  -v $(pwd)/data:/app/local \
+  -v $(pwd)/output:/app/output \
+  -v $(pwd)/reports:/app/report \
+  ghcr.io/vectra-ai-research/halberd:latest
+```
+
+### Environment Variables
+
+```bash
+# Custom configuration
+docker run -d \
+  --name halberd \
+  -p 8080:8080 \
+  -e HALBERD_HOST=0.0.0.0 \
+  -e HALBERD_PORT=8080 \
+  ghcr.io/vectra-ai-research/halberd:v2.2.0
+```
+
+### Available Images
+
+- `ghcr.io/vectra-ai-research/halberd:main` - Latest build
+- `ghcr.io/vectra-ai-research/halberd:latest` - Latest stable release
+- `ghcr.io/vectra-ai-research/halberd:v2.2.0` - Specific version
+
+# Manual Deployment
+
+# Pre-requisite
 
 * **Python:** Version 3.8.x >= 3.12.x
-* **Memory:** 2GB minimum (4GB recommended)
+* **Memory:** 4GB minimum (8GB recommended)
 * **Storage:** 1GB free space
-* **Browser:** Any modern browser (Chrome, Firefox, Edge, or Safari)
 
 # Pre-Installation Steps (2 minutes)
 
@@ -17,8 +66,8 @@
    * Using Git: `git clone https://github.com/vectra-ai-research/Halberd.git`
    * Direct download: [Download ZIP](https://github.com/vectra-ai-research/Halberd/archive/refs/heads/main.zip)
 
-# Installation Guide (~3 minutes)
-## Windows
+## Installation Guide (~3 minutes)
+### Windows
 ```
 # 1. Navigate to Halberd directory
 cd Halberd
@@ -39,7 +88,7 @@ python run.py
 # 6. Access the interface at http://127.0.0.1:8050/
 
 ```
-> Optionally, to use the Halberd Attack Agent, checkout the setup [here](https://github.com/vectra-ai-research/Halberd/wiki/Deployment-Guide/#setup-halberd-attack-agent).
+Optionally, [enable Halberd Attack Agent](https://github.com/vectra-ai-research/Halberd/wiki/Deployment-Guide/#enable-halberd-attack-agent)
 
 ## macOS/Linux
 ```
@@ -62,15 +111,15 @@ curl -sL https://aka.ms/InstallAzureCLIDeb | sudo bash
 # 5. Launch Halberd
 python3 run.py
 
-# 6. Access the interface at http://127.0.0.1:8050/
+# 6. Access Halberd at http://127.0.0.1:8050/
 ```
 
-> Optionally, to use the Halberd Attack Agent, checkout the setup [here](https://github.com/vectra-ai-research/Halberd/wiki/Deployment-Guide/#setup-halberd-attack-agent).
+Optionally, [enable Halberd Attack Agent](https://github.com/vectra-ai-research/Halberd/wiki/Deployment-Guide/#enable-halberd-attack-agent)
 
-## Setup Halberd Attack Agent
+## Enable Halberd Attack Agent
 1. [Generate API key](https://console.anthropic.com/settings/keys) from Anthropic's website
-2. Click on the settings icon in the Halberd navigation bar to expose the app settings
-3. Add & save your anthropic API key. 
+2. Click on the settings icon in the Halberd navigation bar to access the app settings
+3. Add & save your Anthropic API key. 
 4. Your Halberd Attack Agent is ready!
 
 ## Troubleshooting Tips
