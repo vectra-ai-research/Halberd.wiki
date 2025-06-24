@@ -5,6 +5,7 @@
   * [Installation Guide](https://github.com/vectra-ai-research/Halberd/wiki/Deployment-Guide#installation-guide-3-minutes)
     * [macOS/linux](https://github.com/vectra-ai-research/Halberd/wiki/Deployment-Guide#macoslinux)
     * [Windows](https://github.com/vectra-ai-research/Halberd/wiki/Deployment-Guide#windows)
+    * [Enable Halberd Agent](https://github.com/vectra-ai-research/Halberd/wiki/Deployment-Guide/#enable-halberd-attack-agent)
   * [Troubleshoot](https://github.com/vectra-ai-research/Halberd/wiki/Deployment-Guide#troubleshooting-tips)
 * **[Module Details](https://github.com/vectra-ai-research/Halberd/wiki/Module-Details)**
 * **[Usage](https://github.com/vectra-ai-research/Halberd/wiki/Usage)**
