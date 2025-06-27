@@ -1,9 +1,9 @@
 Halberd provides four main views for conducting security testing and analysis in cloud environments. Each view serves a distinct purpose in your security testing workflow:
 
 1. [Attack](https://github.com/vectra-ai-research/Halberd/wiki/UI-&-Navigation#attack-view)
-2. [Recon](https://github.com/vectra-ai-research/Halberd/wiki/UI-&-Navigation#recon-view)
-3. [Automator](https://github.com/vectra-ai-research/Halberd/wiki/UI-&-Navigation#automator-view)
-4. [Analyse](https://github.com/vectra-ai-research/Halberd/wiki/UI-&-Navigation#analyse-view)
+2. [Automator](https://github.com/vectra-ai-research/Halberd/wiki/UI-&-Navigation#automator-view)
+3. [Analyse](https://github.com/vectra-ai-research/Halberd/wiki/UI-&-Navigation#analyse-view)
+4. [Agent](https://github.com/vectra-ai-research/Halberd/wiki/UI-&-Navigation#agent)
 
 # Attack View
 The core testing interface where you execute individual attack techniques against cloud targets.
@@ -21,21 +21,6 @@ The core testing interface where you execute individual attack techniques agains
 * Testing specific security controls
 * Exploratory security testing
 * Validating security configurations
-
-# Recon View
-An intelligence gathering interface that provides rapid reconnaissance capabilities across cloud environments.
-
-## Key Features:
-* **Interactive Dashboards:** Visual exploration of cloud resources and relationships
-* **Entity Mapping:** Relationship mapping between cloud resources
-* **Role Analysis:** Deep dive into roles, permissions and access patterns
-* **User Intelligence:** Detailed user information and access analysis
-
-## Common Uses:
-* Mapping attack surface
-* Understanding resource relationships
-* Access pattern analysis
-* Discovery of potential attack paths
 
 # Automator View
 The automation hub for creating and managing attack sequences through playbooks.
@@ -69,14 +54,13 @@ A comprehensive dashboard for analyzing testing results and gaining insights.
 * Generating reports
 * Tracking testing progress
 
-# Workflow Integration
-These views work together to provide a complete testing lifecycle:
+# Agent View
+An advanced AI agent that allows red teaming in natural language.
 
-1. Use **Recon** to understand the target environment
-2. Execute individual techniques in **Attack** to validate findings
-3. Build automated sequences in **Automator** for repeated testing
-4. Review results and generate reports in **Analyse**
-
-This integrated approach allows for both targeted testing of specific issues and comprehensive security assessments of cloud environments.
+## Key Features:
+* **Discover, configure & execute techniques:** Describe attack objective and discover techniques. Ask agent to configure and execute techniques
+* **Plan attacks:** Create executable test plans directly from natural language
+* **Document support:** Understand new attacks directly from a document and automatically create Halberd playbooks from it
+* **Analyze and report:** Understand technique outputs better and generate custom reports using AI 
 
 > Remember: Always ensure you have proper authorization before conducting any security testing in cloud environments.
